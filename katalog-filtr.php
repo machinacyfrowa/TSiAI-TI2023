@@ -42,7 +42,8 @@ else
     <tr>
         <th>Nazwa</th>
         <th>Cena</th>
-        <th>Stan magazynu</th>
+        <th>Kategoria</th>
+        <th>ID</th>
     </tr>
     <?php foreach($lista as $produkt): ?>
         <?php 
@@ -50,6 +51,7 @@ else
             <td>' . $produkt['nazwa'] . '</td>
             <td>' . formatCena($produkt['cena']) . '</td>
             <td>' . $produkt['kategoria'] . '</td>
+            <td>' . '<a href="koszyk.php?id=' . $produkt['id'] . '">Dodaj do koszyka</a>' . '</td>
         </tr>' 
         ?>
     <?php endforeach; ?>

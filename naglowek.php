@@ -15,7 +15,8 @@
     <a href="zgloszenie.php">Zgłoś naprawę</a> |
     <a href="zgloszenia.php">Lista zgłoszeń</a> |
     <a href="ciasteczka.php">Ciasteczka</a> | 
-    <a href="licznik.php">Licznik</a> | 
+    <a href="licznik.php">Licznik</a> |
+    <a href="koszyk.php">Koszyk</a> | 
     <a href="wyloguj.php">Wyloguj</a>
 </nav>
 <main class="container">
