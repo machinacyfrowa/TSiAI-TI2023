@@ -1,4 +1,5 @@
 <?php
+session_start();
 //slowo kluczowe: function, nazwa funkcji: formatCena, 
 //argumenty: float $cena, zwraca: string
 function formatCena(float $cena): string 

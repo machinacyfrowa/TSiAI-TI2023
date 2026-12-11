@@ -1,5 +1,6 @@
 <?php
-require_once 'funkcje.php';
+
+require_once __DIR__.'/funkcje.php';
 /**
  * zgloszenie.php — Formularz zgłoszenia naprawy sprzętu
  * 
@@ -10,7 +11,7 @@ require_once 'funkcje.php';
  * Architektura: Pojedynczy plik (all-in-one) zawierający PHP i HTML,
  * gdzie sama strona obsługuje zarówno GET (wyświetlenie), jak i POST (przetworzenie)
  */
-
+require_once __DIR__.'/naglowek.php';
 // Sprawdza, czy żądanie przyszło metodą POST (formularz został wysłany)
 // Jeśli $_SERVER["REQUEST_METHOD"] === "POST", znaczy że dane formularza zostały przesłane
 $wyslano = $_SERVER["REQUEST_METHOD"] === "POST";
@@ -64,19 +65,7 @@ if ($wyslano) {
     }
 }
 ?>
-<!DOCTYPE html>
-<html lang="pl">
 
-<head>
-    <!-- Deklaracja standardu HTML5 i języka polskiego dla strony -->
-    <meta charset="UTF-8"><!-- Kodowanie znaków UTF-8, umożliwia wyświetlanie polskich liter -->
-    <title>Zgłoszenie — ElektroSerwis</title><!-- Tytuł strony widoczny na karcie przeglądarki -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-</head>
-
-<body>
-    <div class="container">
     <!-- Nagłówek strony -->
     <h1>Zgłoś naprawę</h1>
 
@@ -169,7 +158,6 @@ if ($wyslano) {
             </p>
         <?php } } ?>
     </div>
-</body>
-
-</html>
-<!-- Koniec dokumentu HTML -->
+<?php
+require_once __DIR__.'/stopka.php';
+?>

@@ -1,8 +1,11 @@
 <?php
+
 //import danych
-require 'dane-start.php';
+require_once __DIR__.'/dane-start.php';
 //import funkcji
-require 'funkcje.php';
+require_once __DIR__.'/funkcje.php';
+
+require_once __DIR__.'/naglowek.php';
 
 //spodziewamy się, że dostaniemy tekst z <input name="filtr">, jeśli nie to ustawiamy pusty ciąg
 //?? to nullcoalescing operator, zwraca wartość po lewej jeśli istnieje, w przeciwnym razie wartość po prawej
@@ -51,3 +54,6 @@ else
         ?>
     <?php endforeach; ?>
 </table>
+<?php
+require_once __DIR__.'/stopka.php';
+?>
